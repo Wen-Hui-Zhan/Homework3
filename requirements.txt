@@ -1,0 +1,19 @@
+# 核心地理資料處理
+geopandas>=0.13.0
+pandas>=1.5.0
+numpy>=1.21.0
+
+# 視覺化
+matplotlib>=3.5.0
+seaborn>=0.11.0
+folium>=0.14.0
+
+# 環境變數處理
+python-dotenv>=0.19.0
+
+# 網路請求
+requests>=2.28.0
+
+# 可選：Jupyter 支援
+jupyter>=1.0.0
+ipywidgets>=7.6.0
